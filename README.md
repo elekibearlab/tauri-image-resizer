@@ -1,7 +1,29 @@
-# Tauri + Vanilla TS
+# image-resizer
 
-This template should help get you started developing with Tauri in vanilla HTML, CSS and Typescript.
+選んだ画像を Rust でまとめて縮小する、Tauri 2 のサンプルアプリです。
+動画「Tauri入門！Rustでデスクトップアプリを作る仕組みと書き方」で作ったものです。
 
-## Recommended IDE Setup
+[English](README.en.md)
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+## 入っているもの
+
+| しくみ | 場所 |
+| --- | --- |
+| コマンド（`#[tauri::command]` と `invoke`） | `src-tauri/src/lib.rs` の `resize_images`、`src/main.ts` |
+| チャネル（縮小の進み具合を画面へ送る） | `Channel<Progress>` |
+| イベント（縮小した枚数の合計を知らせる） | `app.emit("resized-count", …)` と `listen` |
+| State（アプリ全体で持つ値） | `ResizedCount`（`Mutex<u32>`） |
+| プラグイン（ファイルを選ぶダイアログ） | `tauri-plugin-dialog` |
+| 権限 | `src-tauri/capabilities/default.json` |
+
+## 動かす
+
+準備は公式の [Prerequisites](https://v2.tauri.app/start/prerequisites/)（Rust・Node.js、Windows は C++ Build Tools）。
+
+```console
+npm install
+npm run tauri dev     # 開発
+npm run tauri build   # インストーラを作る
+```
+
+縮小した画像は、元の画像と同じフォルダの `resized/` に保存します。

@@ -19,9 +19,10 @@ tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2", features = [] }
-tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+tauri-plugin-dialog = "2"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
 
 
 # Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
@@ -31,3 +32,7 @@ lto = true
 opt-level = 3
 panic = "abort"
 strip = true
+
+# Decoding photos is very slow without optimization, even in `tauri dev`.
+[profile.dev.package."*"]
+opt-level = 3

@@ -1,7 +1,7 @@
 # image-resizer
 
-A Tauri 2 sample app that shrinks a batch of images with Rust.
-It was built for the video "Tauri for Beginners: How to Build Desktop Apps with Rust".
+A Tauri 2 sample app that shrinks a batch of images with Rust.\
+It is meant for explanation, so the implementation is kept to a minimum.
 
 [日本語](README.md)
 
@@ -14,6 +14,7 @@ It was built for the video "Tauri for Beginners: How to Build Desktop Apps with 
 | Events (announcing the total number resized) | `app.emit("resized-count", …)` and `listen` |
 | State (app-wide values) | `ResizedCount` (`Mutex<u32>`) |
 | Plugins (file picker dialog) | `tauri-plugin-dialog` |
+| Plugins (show output in Explorer / Finder) | `revealItemInDir` from `tauri-plugin-opener` |
 | Permissions | `src-tauri/capabilities/default.json` |
 
 ## Run

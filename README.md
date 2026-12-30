@@ -1,7 +1,7 @@
 # image-resizer
 
-選んだ画像を Rust でまとめて縮小する、Tauri 2 のサンプルアプリです。
-動画「Tauri入門！Rustでデスクトップアプリを作る仕組みと書き方」で作ったものです。
+選んだ画像を Rust でまとめて縮小する、Tauri 2 のサンプルアプリです。\
+解説用のため、実装は最小限にしています。
 
 [English](README.en.md)
 
@@ -14,6 +14,7 @@
 | イベント（縮小した枚数の合計を知らせる） | `app.emit("resized-count", …)` と `listen` |
 | State（アプリ全体で持つ値） | `ResizedCount`（`Mutex<u32>`） |
 | プラグイン（ファイルを選ぶダイアログ） | `tauri-plugin-dialog` |
+| プラグイン（Explorer などで出力先を開く） | `tauri-plugin-opener` の `revealItemInDir` |
 | 権限 | `src-tauri/capabilities/default.json` |
 
 ## 動かす
@@ -26,4 +27,4 @@ npm run tauri dev     # 開発
 npm run tauri build   # インストーラを作る
 ```
 
-縮小した画像は、元の画像と同じフォルダの `resized/` に保存します。
+縮小した画像は、元の画像と同じフォルダの `resized/` 配下に保存します。

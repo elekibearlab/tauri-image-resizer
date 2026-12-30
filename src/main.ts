@@ -75,7 +75,7 @@ resizeButton.addEventListener("click", async () => {
       item.innerHTML = `<span class="name">${name}</span>
         <span class="sizes">${formatSize(before)} → <b>${formatSize(after)}</b></span>
         <span class="saved">-${Math.round((1 - after / before) * 100)}%</span>
-        <button class="open">Open →</button>`;
+        <button class="open">Open</button>`;
       // The opener plugin shows the file, selected, in Explorer / Finder.
       item.querySelector("button")!.onclick = () => revealItemInDir(path).catch(showError);
       $("results").append(item);

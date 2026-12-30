@@ -19,7 +19,7 @@ It is meant for explanation, so the implementation is kept to a minimum.
 
 ## Run
 
-Set up the official [Prerequisites](https://v2.tauri.app/start/prerequisites/) first (Rust, Node.js, and the C++ Build Tools on Windows).
+See the official [Prerequisites](https://v2.tauri.app/start/prerequisites/).
 
 ```console
 npm install

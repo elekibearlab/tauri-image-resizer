@@ -1,6 +1,6 @@
 English | [日本語](README.md)
 
-# image-resizer
+# tauri-image-resizer
 
 A Tauri 2 sample app that shrinks a batch of images with Rust.\
 It is meant for explanation, so the implementation is kept to a minimum.

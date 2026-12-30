@@ -1,6 +1,6 @@
 [English](README.en.md) | 日本語
 
-# image-resizer
+# tauri-image-resizer
 
 選んだ画像を Rust でまとめて縮小する、Tauri 2 のサンプルアプリです。\
 解説用のため、最小限の実装にしています。

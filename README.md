@@ -1,9 +1,11 @@
+[English](README.en.md) | 日本語
+
 # image-resizer
 
 選んだ画像を Rust でまとめて縮小する、Tauri 2 のサンプルアプリです。\
 解説用のため、最小限の実装にしています。
 
-[English](README.en.md)
+![画像を縮小したあとの画面](docs/images/app.png)
 
 ## 入っているもの
 
@@ -19,7 +21,7 @@
 
 ## 動かす
 
-準備は公式の [Prerequisites](https://v2.tauri.app/start/prerequisites/) を参照。
+準備は公式の [Prerequisites](https://v2.tauri.app/start/prerequisites/) を参照してください。
 
 ```console
 npm install
